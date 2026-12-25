@@ -1,6 +1,6 @@
 # submission/
 
-One file lives here: **`https://github.com/AhmadZafar123/FlyRank-AI-Internship.git`**.
+One file lives here: **`paper_url.txt`**.
 
 When your capstone research paper is deployed, replace the placeholder in
 `paper_url.txt` with **exactly one line — the direct URL of your deployed paper**.
